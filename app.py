@@ -64,7 +64,7 @@ st.markdown("""
         border-radius: 6px;
     }
 
-    /* Barra lateral con acento lateral cian */
+    /* Barra lateral con acento lateral cian y buen contraste */
     section[data-testid="stSidebar"] {
         background-color: #0F1941;
         border-right: 3px solid #00D7FF;
@@ -90,6 +90,26 @@ st.markdown("""
     </style>
 """, unsafe_allow_html=True)
 
+# --- CONTROL DE ACCESO POR CONTRASEÑA ---
+def verificar_acceso():
+    if "autenticado" not in st.session_state:
+        st.session_state.autenticado = False
+
+    if not st.session_state.autenticado:
+        st.title("🔒 Acceso Restringido")
+        st.markdown("Ingresa la contraseña para acceder al **Extractor MTSS**.")
+        clave = st.text_input("Contraseña:", type="password")
+        if st.button("Entrar"):
+            if clave == st.secrets.get("PASSWORD_APP", ""):
+                st.session_state.autenticado = True
+                st.rerun()
+            else:
+                st.error("Contraseña incorrecta.")
+        st.stop()
+
+verificar_acceso()
+
+# --- CONTENIDO PRINCIPAL ---
 st.title("💼 Extractor de Documentos - Consejos de Salarios MTSS")
 st.markdown("""
 Esta herramienta web permite buscar, registrar y descargar de forma automática las actas, decretos y documentos 
