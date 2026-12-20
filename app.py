@@ -20,6 +20,78 @@ st.set_page_config(
     layout="wide"
 )
 
+# --- ESTILOS PERSONALIZADOS (PALETA DE COLORES) ---
+st.markdown("""
+    <style>
+    /* Encabezados en azul profundo */
+    h1, h2, h3 {
+        color: #0F1941 !important;
+    }
+
+    /* Botón principal con borde cian y efecto hover */
+    div.stButton > button {
+        background-color: #2175D9;
+        color: #FFFFFF;
+        border: 2px solid #00D7FF;
+        border-radius: 8px;
+        font-weight: 600;
+        padding: 0.5rem 1.2rem;
+        transition: all 0.2s ease-in-out;
+    }
+    div.stButton > button:hover {
+        background-color: #4E90E1;
+        border-color: #00D7FF;
+        color: #FFFFFF;
+    }
+
+    /* Botones de descarga */
+    div.stDownloadButton > button {
+        background-color: #404767;
+        color: #FFFFFF;
+        border: 2px solid #00D7FF;
+        border-radius: 8px;
+        font-weight: 600;
+    }
+    div.stDownloadButton > button:hover {
+        background-color: #2175D9;
+        color: #FFFFFF;
+    }
+
+    /* Etiquetas del selector múltiple (Grupo_01, Grupo_02...) */
+    span[data-baseweb="tag"] {
+        background-color: #4E90E1 !important;
+        color: #FFFFFF !important;
+        border-radius: 6px;
+    }
+
+    /* Barra lateral con acento lateral cian */
+    section[data-testid="stSidebar"] {
+        background-color: #0F1941;
+        border-right: 3px solid #00D7FF;
+    }
+    section[data-testid="stSidebar"] * {
+        color: #CFD1D9 !important;
+    }
+    section[data-testid="stSidebar"] label, 
+    section[data-testid="stSidebar"] h1, 
+    section[data-testid="stSidebar"] h2, 
+    section[data-testid="stSidebar"] h3 {
+        color: #FFFFFF !important;
+    }
+
+    /* Bordes y detalles secundarios */
+    .stAlert {
+        background-color: #A6C8F0 !important;
+        color: #0F1941 !important;
+        border-left: 4px solid #2175D9 !important;
+    }
+
+    /* Ocultar menú y pie de página por defecto de Streamlit */
+    #MainMenu {visibility: hidden;}
+    footer {visibility: hidden;}
+    </style>
+""", unsafe_allow_html=True)
+
 st.title("💼 Extractor de Documentos - Consejos de Salarios MTSS")
 st.markdown("""
 Esta herramienta web permite buscar, registrar y descargar de forma automática las actas, decretos y documentos 
