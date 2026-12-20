@@ -69,13 +69,11 @@ st.markdown("""
         background-color: #0F1941;
         border-right: 3px solid #00D7FF;
     }
-    section[data-testid="stSidebar"] * {
-        color: #CFD1D9 !important;
-    }
-    section[data-testid="stSidebar"] label, 
-    section[data-testid="stSidebar"] h1, 
-    section[data-testid="stSidebar"] h2, 
-    section[data-testid="stSidebar"] h3 {
+    section[data-testid="stSidebar"] label,
+    section[data-testid="stSidebar"] h1,
+    section[data-testid="stSidebar"] h2,
+    section[data-testid="stSidebar"] h3,
+    section[data-testid="stSidebar"] p {
         color: #FFFFFF !important;
     }
 
