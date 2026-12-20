@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#2175D9"              # Azul principal (etiquetas Grupo_XX, botones activos, enlaces)
+backgroundColor = "#F8F9FA"           # Fondo principal claro (puedes cambiarlo a #0F1941 si quieres modo oscuro)
+secondaryBackgroundColor = "#CFD1D9"  # Fondo de la barra lateral
+textColor = "#0F1941"                 # Azul muy oscuro para máxima legibilidad
+font = "sans serif"
